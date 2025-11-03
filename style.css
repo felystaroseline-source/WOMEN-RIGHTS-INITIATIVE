@@ -1,0 +1,203 @@
+    body{
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: beige;
+        color: #333;
+        line-height: 1.5;
+    }
+
+header{
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  padding: 20px;
+  border: 1px solid;
+  border-radius: 1px;
+  background-color: rosybrown;
+}
+
+.nav a {
+    margin-top: 15px;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.nav-bar{
+    text-decoration: none;
+    padding: 10px 10px 10px 10px;
+}
+
+.nav-brand {
+    text-decoration: none;
+    color: dodgerblue;
+    margin-left: 20px;
+    font-size: 1.1em;
+    transition: color;
+}
+
+.nav-link:hover {
+    color: #8e44ad;
+    font-weight: bold;
+}
+
+.nav-link{
+    display: block;
+    margin: 10px 0;
+}
+
+main{
+
+    padding: 2em;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    max-width: 200px;
+    margin: auto;
+}
+label{
+    margin-top: 1em;
+}
+ input, textarea {
+    padding: 0.5em;
+    margin-top: 0.5em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+button{
+    margin-top: 1.5em;
+    padding: 0.7em;
+    background-color: #8e44ad;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+footer{
+    text-align: center;
+    padding: 1em;
+    background-color: #eee;
+    
+}
+
+.logo-image {
+    background-image: url(images/WRI\ logo.jpg);
+    background-size: cover;
+    width: 200px;
+    height: 200px;
+    display: flex;
+    margin-right: 50px;
+}
+
+.felis{
+    width: 70%;
+    max-height: 400px;
+    margin-bottom: 20px;
+}
+img{
+    max-width: 50%;
+    height: auto;
+    display: block;
+    margin: 1em auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+footer{
+    background-color: #ff69b4;
+    color: #fff;
+    padding: 1.5em;
+    margin: 2em auto;
+    border-radius: 12px;
+    max-width: 900px;
+    text-align: center;
+    border: 3px solid #ffd700;
+    
+}
+header{
+    background-color: grey;
+    color: #ffffff ;
+}
+.site-content{
+    background-color: #ff69b4;
+    color: #333;
+}
+.heart{
+    width: 20%;
+    max-width: 60px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+
+}
+.main ,h2 ,p{
+    text-align: center;
+}
+.testmonials{
+    background-image: url(images/IMG_1352.JPG);
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 70px 20px;
+    text-align: center;
+}
+.main{ 
+    background-color: grey;
+
+}
+h1{
+    text-align: center;
+}
+text{
+   
+}
+
+
+content ,h3{
+    text-align: center;
+}
+social media, h5{
+    text-align: center;
+}
+.banner{
+    background-image: url(images/img\ c1.JPG);
+    
+}
+.banner h2,p,h3,p,h3,p,h3,p{
+    font-size: large;
+    text-decoration: none;
+    color: black;
+}
+.banner h2,h3,h3,h3{
+    text-decoration:solid;
+    font-weight: bolder;
+}
+row{
+    text-align: center;
+}
+nav a{
+    margin: 0 50px;
+    font-weight: bolder;
+    text-decoration: none;
+    color:black;
+}
+header{
+    background-color: grey;
+}
+.services h4,h4,h4{
+    text-decoration: dotted;
+    font-weight: bold;
+
+}
+.services p,p,p{
+    font-weight: 300px;
+}
+.men{
+    background-color: lightblue;
+}
+.text{
+    height: 100%;
+    margin: 0;
+    padding: 100;
+}
+.back{
+    background-image: url(images/bak.jpg);
+}
